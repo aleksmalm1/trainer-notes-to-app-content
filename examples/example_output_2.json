@@ -1,0 +1,218 @@
+{
+  "programDraft": {
+    "id": "start_line_and_jump_confidence",
+    "name": "Start-Line and Jump Confidence",
+    "description": "A short beginner-friendly training pack for teams that already have some focus but need calmer start-line behavior and simple low jump confidence.",
+    "difficulty": "beginner",
+    "durationWeeks": 2,
+    "sessionMinutes": null,
+    "imagePath": null,
+    "bulletPoints": [
+      "Practice calm start-line behavior",
+      "Build confidence with one low jump",
+      "Keep handler timing simple and clear"
+    ],
+    "sessions": [
+      {
+        "id": "sljc_session_1",
+        "orderIndex": 1,
+        "title": "Start-Line Calmness",
+        "goal": "Help the dog wait calmly while the handler moves a short distance.",
+        "description": "This session focuses on simple start-line patience without adding speed or long sequences.",
+        "equipment": [
+          "Treats",
+          "Toy",
+          "Mat"
+        ],
+        "skillFocus": [
+          "start_line",
+          "calmness",
+          "handler_timing"
+        ],
+        "estimatedMinutes": null,
+        "imagePath": null,
+        "exercises": [
+          {
+            "id": "sljc_s1_e1",
+            "name": "Short Handler Step-Away",
+            "description": "Practice the dog waiting while the handler takes one or two steps away.",
+            "orderIndex": 1,
+            "videoUrl": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null,
+            "equipment": [
+              "Treats",
+              "Toy",
+              "Mat"
+            ],
+            "skillFocus": [
+              "start_line",
+              "calmness"
+            ],
+            "guideSteps": [
+              "Place the dog in a simple start position.",
+              "Take one or two steps away.",
+              "Return and reward if the dog stays calm.",
+              "Keep repetitions short so the dog does not get frustrated."
+            ]
+          },
+          {
+            "id": "sljc_s1_e2",
+            "name": "Single Cue Practice",
+            "description": "Practice avoiding repeated commands during start-line work.",
+            "orderIndex": 2,
+            "videoUrl": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null,
+            "equipment": [
+              "Treats"
+            ],
+            "skillFocus": [
+              "cue_clarity",
+              "handler_consistency"
+            ],
+            "guideSteps": [
+              "Set up the dog calmly.",
+              "Give the cue once.",
+              "Avoid repeating the command many times.",
+              "Reward calm waiting or reset if needed."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sljc_session_2",
+        "orderIndex": 2,
+        "title": "Low Jump Confidence",
+        "goal": "Build confidence over one low jump or ground pole without adding speed.",
+        "description": "This session introduces a simple straight approach to one low jump while keeping the focus on confidence and handler timing.",
+        "equipment": [
+          "Treats",
+          "Toy",
+          "Low jump",
+          "Pole"
+        ],
+        "skillFocus": [
+          "jump_confidence",
+          "straight_approach",
+          "handler_timing"
+        ],
+        "estimatedMinutes": null,
+        "imagePath": null,
+        "exercises": [
+          {
+            "id": "sljc_s2_e1",
+            "name": "Straight Low Jump",
+            "description": "Practice a simple straight approach over one low jump.",
+            "orderIndex": 1,
+            "videoUrl": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null,
+            "equipment": [
+              "Low jump",
+              "Treats",
+              "Toy"
+            ],
+            "skillFocus": [
+              "jump_confidence",
+              "straight_approach"
+            ],
+            "guideSteps": [
+              "Set up one low jump in a straight line.",
+              "Keep the approach simple.",
+              "Reward after the dog completes the jump.",
+              "Do not chase speed during this exercise."
+            ]
+          },
+          {
+            "id": "sljc_s2_e2",
+            "name": "Pole-on-Ground Option",
+            "description": "Use a very low jump or pole on the ground if the dog is unsure.",
+            "orderIndex": 2,
+            "videoUrl": null,
+            "durationSeconds": null,
+            "thumbnailUrl": null,
+            "equipment": [
+              "Pole",
+              "Treats",
+              "Toy"
+            ],
+            "skillFocus": [
+              "confidence",
+              "safe_progression"
+            ],
+            "guideSteps": [
+              "Lower the jump or place a pole on the ground.",
+              "Let the dog move over it without pressure.",
+              "Reward confident attempts.",
+              "Keep the exercise simple and positive."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "review": {
+    "assumptionsMade": [
+      "The program name was created from the trainer note topics: start-line stays and jump confidence.",
+      "The duration was set to 2 weeks because the trainer wrote 'maybe 2 weeks or just 2 sessions'.",
+      "Session minutes were left as null because no exact session length was provided.",
+      "The mat was included only as optional equipment because the trainer wrote 'maybe mat if needed'.",
+      "Media fields were set to null because no images, videos, or thumbnails were provided."
+    ],
+    "questionsForTrainer": [
+      "Should this be a 2-week program or simply a 2-session training pack?",
+      "Should the mat be included as standard equipment or only optional support?",
+      "What exact session length should be used for these sessions?",
+      "Should 'pole on ground' be its own exercise or only a regression note inside the low jump exercise?"
+    ],
+    "missingFields": [
+      "sessionMinutes",
+      "estimatedMinutes",
+      "imagePath",
+      "videoUrl",
+      "thumbnailUrl",
+      "durationSeconds"
+    ],
+    "fieldsNeedingReview": [
+      "Whether this should be published as a program or short training pack",
+      "Exact session duration",
+      "Guide steps for start-line calmness",
+      "Use of mat as optional equipment",
+      "Low jump regression wording"
+    ],
+    "sourceTrace": [
+      {
+        "outputPart": "Start-line and jump confidence topic",
+        "supportedByTrainerNote": "more like start-line stays and first jump confidence"
+      },
+      {
+        "outputPart": "Session 1: Start-Line Calmness",
+        "supportedByTrainerNote": "First session should be start-line calmness"
+      },
+      {
+        "outputPart": "Short Handler Step-Away exercise",
+        "supportedByTrainerNote": "handler takes one or two steps, returns and rewards"
+      },
+      {
+        "outputPart": "Single Cue Practice",
+        "supportedByTrainerNote": "Important that handler does not repeat command ten times"
+      },
+      {
+        "outputPart": "Session 2: Low Jump Confidence",
+        "supportedByTrainerNote": "Second session can be low jump confidence. Only one low jump. Straight approach"
+      },
+      {
+        "outputPart": "Pole-on-Ground Option",
+        "supportedByTrainerNote": "If dog is unsure, make jump very low or use pole on ground"
+      }
+    ],
+    "deliberatelyLeftOut": [
+      "Long obstacle sequences",
+      "Advanced handling",
+      "Competition pressure",
+      "Automatic app publishing",
+      "Personalized dog-specific advice"
+    ]
+  }
+}
